@@ -5,36 +5,64 @@
 [submodule "SexSeek"]
 	path = SexSeek
 	url = https://github.com/saketlab/SexSeek
-[submodule "alethiaR"]
-	path = alethiaR
-	url = https://github.com/saketlab/alethia
-	branch = main
-	subdir = R
 [submodule "anumaan"]
 	path = anumaan
 	url = https://github.com/saketlab/anumaan
+[submodule "bharatverse"]
+	path = bharatverse
+	url = https://github.com/saketlab/bharatverse
 [submodule "censusindia"]
 	path = censusindia
 	url = https://github.com/saketlab/censusindia
+[submodule "consumptionsurveyindia"]
+	path = consumptionsurveyindia
+	url = https://github.com/saketlab/consumptionsurveyindia
+[submodule "educationsurveyindia"]
+	path = educationsurveyindia
+	url = https://github.com/saketlab/educationsurveyindia
 [submodule "genevintage"]
 	path = genevintage
 	url = https://github.com/saketlab/genevintage
 	branch = main
 	subdir = R
+[submodule "householdtravelsurveyindia"]
+	path = householdtravelsurveyindia
+	url = https://github.com/saketlab/householdtravelsurveyindia
+[submodule "lasi"]
+	path = lasi
+	url = https://github.com/saketlab/lasi
 [submodule "lightson"]
 	path = lightson
 	url = https://github.com/saketlab/lightson
 [submodule "mospiR"]
 	path = mospiR
-	url = https://github.com/saketkc/mospiR
+	url = https://github.com/saketlab/mospiR
 [submodule "nesstarR"]
 	path = nesstarR
 	url = https://github.com/saketkc/nesstarR
+[submodule "nfhs1"]
+	path = nfhs1
+	url = https://github.com/saketlab/nfhs1
+[submodule "nfhs2"]
+	path = nfhs2
+	url = https://github.com/saketlab/nfhs2
+[submodule "nfhs3"]
+	path = nfhs3
+	url = https://github.com/saketlab/nfhs3
+[submodule "nfhs4"]
+	path = nfhs4
+	url = https://github.com/saketlab/nfhs4
+[submodule "nfhs5"]
+	path = nfhs5
+	url = https://github.com/saketlab/nfhs5
 [submodule "seqout"]
 	path = seqout
 	url = https://github.com/saketlab/seqout
 	branch = main
 	subdir = R
+[submodule "timeusesurveyindia"]
+	path = timeusesurveyindia
+	url = https://github.com/saketlab/timeusesurveyindia
 [submodule "varunayan"]
 	path = varunayan
 	url = https://github.com/saketlab/varunayan
