@@ -39,7 +39,7 @@
 	url = https://github.com/saketlab/mospiR
 [submodule "nesstarR"]
 	path = nesstarR
-	url = https://github.com/saketkc/nesstarR
+	url = https://github.com/saketlab/nesstarR
 [submodule "nfhs1"]
 	path = nfhs1
 	url = https://github.com/saketlab/nfhs1
